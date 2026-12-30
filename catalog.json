@@ -1,0 +1,45 @@
+{
+  "catalogVersion": 1,
+  "repository": "https://github.com/XCoordi/coord-skills",
+  "defaultBranch": "main",
+  "skills": [
+    {
+      "name": "apt-to-coord-migrate",
+      "description": "跨电脑将 APT（Antigravity Project Threads）管理的单个项目资产（.agents/ 记忆、任务档案、提示词/技能）与本地 APT 状态（apt.db / registry.json 中的任务、线程摘要、决策）零依赖导出打包，并安全导入目标电脑的 Coord SQLite 测试库或正式库（自动备份、--dry-run 预演、tsk-078 归档分层、__global__ 游标推进与防撞号校验）。",
+      "path": "skills/apt-to-coord-migrate",
+      "runtime": [
+        "coord",
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "requirements": {
+        "node": ">=22.5.0"
+      },
+      "tags": [
+        "migration",
+        "apt",
+        "coord",
+        "sqlite",
+        "zero-deps"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "name": "skill-starter",
+      "description": "标准 Agent Skill 脚手架模板，包含规范 YAML frontmatter、触发条件、安全护栏与分步执行 SOP 结构。",
+      "path": "templates/skill-starter",
+      "runtime": [
+        "coord",
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "tags": [
+        "template",
+        "starter"
+      ]
+    }
+  ]
+}
